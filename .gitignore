@@ -1,35 +1,3 @@
-# Factory CLI private data
-sessions/
-tasks/
-auth.json
-history.json
-settings.json
-logs/
-artifacts/
-
-# Droids with security issues
-droids/deployment-specialist.md
-
-# Sensitive configuration
-config.json
-mcp.json
-
-
-# Implementation/phase documentation (keep only user-facing docs)
-docs/phase-2-complete.md
-docs/phase-3-complete.md
-docs/phase-4-verification-complete.md
-docs/symlinks-setup-complete.md
-docs/droids-fixed-summary.md
-
-# OS files
 .DS_Store
-*.swp
-*.swo
-*~
-
-# IDE
-.vscode/
-.idea/
-scripts
-scripts/create-factory-symlinks.sh
+__pycache__/
+.pytest_cache/
